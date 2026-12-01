@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="canadian_cities" translatable="false">
+        <item>Ottawa</item>
+        <item>Toronto</item>
+        <item>Montreal</item>
+        <item>Vancouver</item>
+        <item>Calgary</item>
+        <item>Edmonton</item>
+        <item>Winnipeg</item>
+        <item>Quebec</item>
+        <item>Halifax</item>
+        <item>Victoria</item>
+        <item>Regina</item>
+        <item>Saskatoon</item>
+        <item>Hamilton</item>
+        <item>Kitchener</item>
+        <item>London</item>
+        <item>Windsor</item>
+        <item>Mississauga</item>
+        <item>Brampton</item>
+        <item>Markham</item>
+        <item>Oshawa</item>
+        <item>Brantford</item>
+        <item>Kingston</item>
+        <item>Sudbury</item>
+        <item>Thunder Bay</item>
+        <item>Fredericton</item>
+        <item>Moncton</item>
+        <item>Charlottetown</item>
+        <item>St. John\'s</item>
+        <item>Whitehorse</item>
+        <item>Yellowknife</item>
+        <item>Iqaluit</item>
+    </string-array>
+</resources>

@@ -44,6 +44,15 @@
         app:layout_constraintStart_toStartOf="@id/startChatButton"
         app:layout_constraintTop_toBottomOf="@id/startChatButton" />
 
+    <Button
+        android:id="@+id/weatherButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/weather_forecast"
+        app:layout_constraintStart_toStartOf="@id/testToolbarButton"
+        app:layout_constraintTop_toBottomOf="@id/testToolbarButton" />
+
     <TextView
         android:id="@+id/logView"
         android:layout_width="0dp"

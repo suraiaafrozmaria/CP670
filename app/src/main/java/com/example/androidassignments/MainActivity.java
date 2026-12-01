@@ -54,6 +54,10 @@ public class MainActivity extends AppCompatActivity {
             Intent toolbarIntent = new Intent(MainActivity.this, TestToolbar.class);
             startActivity(toolbarIntent);
         });
+
+        Button weatherButton = findViewById(R.id.weatherButton);
+        weatherButton.setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, WeatherForecast.class)));
     }
 
     @Override

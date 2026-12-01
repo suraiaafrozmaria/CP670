@@ -8,6 +8,8 @@
         android:name="android.hardware.camera"
         android:required="false" />
 
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -51,6 +53,13 @@
             android:exported="false"
             android:label="@string/test_toolbar"
             android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".WeatherForecast"
+            android:exported="false"
+            android:label="@string/weather_forecast"
+            android:parentActivityName=".MainActivity" />
+
     </application>
 
 </manifest>

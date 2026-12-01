@@ -40,4 +40,11 @@
     <string name="custom_dialog_title">Définir un nouveau message</string>
     <string name="new_message_hint">Nouveau message</string>
     <string name="dialog_icon_description">Icône de la boîte de dialogue</string>
+
+    <string name="weather_forecast">Prévisions météo</string>
+    <string name="current_temp">Actuelle : %1$s °C</string>
+    <string name="min_temp">Min : %1$s °C</string>
+    <string name="max_temp">Max : %1$s °C</string>
+    <string name="weather_image_description">Icône de la météo actuelle</string>
+    <string name="weather_error">Impossible de charger la météo. Vérifiez votre connexion.</string>
 </resources>
