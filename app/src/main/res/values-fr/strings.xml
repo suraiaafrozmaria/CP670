@@ -47,4 +47,7 @@
     <string name="max_temp">Max : %1$s °C</string>
     <string name="weather_image_description">Icône de la météo actuelle</string>
     <string name="weather_error">Impossible de charger la météo. Vérifiez votre connexion.</string>
+
+    <string name="delete_message">Supprimer ce message</string>
+    <string name="message_id">ID : %1$d</string>
 </resources>

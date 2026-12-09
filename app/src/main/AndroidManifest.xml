@@ -53,13 +53,15 @@
             android:exported="false"
             android:label="@string/test_toolbar"
             android:parentActivityName=".MainActivity" />
-
         <activity
             android:name=".WeatherForecast"
             android:exported="false"
             android:label="@string/weather_forecast"
             android:parentActivityName=".MainActivity" />
-
+        <activity
+            android:name=".MessageDetails"
+            android:exported="false"
+            android:parentActivityName=".ChatWindow" />
     </application>
 
 </manifest>

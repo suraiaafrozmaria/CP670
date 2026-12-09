@@ -55,4 +55,7 @@
     <string name="max_temp">Max: %1$s°C</string>
     <string name="weather_image_description">Current weather icon</string>
     <string name="weather_error">Could not load the weather. Check your connection.</string>
+
+    <string name="delete_message">Delete this message</string>
+    <string name="message_id">ID: %1$d</string>
 </resources>
